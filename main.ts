@@ -1,14 +1,18 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// main.ts — Emberwick Lantern's hand-in program (Node 22, standard library only).
+// The game is this directory's game/ folder: plain static files a desktop browser
+// loads offline (game/index.html and its ES modules, no library, no network
+// request). This program copies game/ and screenshots/ from beside this file to
+// /output and writes /output/dossier.json — the summary the judge reads — with
+// the vendored make.fun library (vendor/makefun-game.ts).
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// Emberwick Lantern is a point and click night in a harbour town: Wren, the
+// lantern-keeper's apprentice, relights seven lamps across six painted scenes,
+// solves thirty-two small puzzles, and ends the night one of three ways,
+// depending on how many lamps burn. The screenshots in screenshots/ are real
+// renders of the game (the first by name is the cover); the dossier is built
+// from the game and the screenshots exactly as the gate rebuilds it.
+//
+// Serve the game locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
